@@ -1,0 +1,384 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-brand-cream text-brand-charcoal font-body antialiased selection:bg-brand-blush selection:text-brand-burgundy;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading text-brand-charcoal;
+  }
+}
+
+/* Custom CSS-only Animations for Premium Feel */
+@keyframes float-leaf-1 {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translateY(-15px) rotate(8deg) scale(1.05);
+  }
+}
+
+@keyframes float-leaf-2 {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) rotate(-6deg) scale(0.95);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(140, 74, 99, 0.35);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 15px rgba(140, 74, 99, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(140, 74, 99, 0);
+  }
+}
+
+/* Looping golden shine sweep for the Standout Hero button */
+@keyframes gold-shine-loop {
+  0% {
+    left: -150%;
+  }
+  50% {
+    left: 150%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+.animate-float-1 {
+  animation: float-leaf-1 12s ease-in-out infinite;
+}
+
+.animate-float-2 {
+  animation: float-leaf-2 10s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.5s cubic-bezier(0.215, 0.610, 0.355, 1) infinite;
+}
+
+/* Glassmorphism Styles */
+.glass-header {
+  background: rgba(253, 248, 244, 0.82);
+  position: relative;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1.5px solid rgba(212, 180, 131, 0.35); /* Subtle luxury divider below navbar */
+  box-shadow: 0 4px 30px rgba(140, 74, 99, 0.04);
+}
+
+.glass-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(140, 74, 99, 0.025); /* Faint rose-burgundy tint */
+  pointer-events: none;
+  z-index: -1;
+}
+
+.glass-card {
+  background: rgba(253, 248, 244, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(212, 180, 131, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(140, 74, 99, 0.02);
+  transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.glass-card:hover {
+  background: rgba(253, 248, 244, 0.85);
+  border-color: rgba(212, 180, 131, 0.45);
+  box-shadow: 0 12px 40px 0 rgba(140, 74, 99, 0.06);
+  transform: translateY(-4px);
+}
+
+/* Organic Mask shapes for images */
+.organic-shape-1 {
+  border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%;
+}
+
+.organic-shape-2 {
+  border-radius: 40% 60% 30% 70% / 60% 50% 50% 40%;
+}
+
+.organic-shape-3 {
+  border-radius: 50% 50% 30% 70% / 50% 60% 40% 50%;
+}
+
+/* Hide scrollbar but keep functional scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
+/* ==================================================
+   LUXURY SIGNATURE BUTTON SYSTEM (Bespoke Product Label Style)
+   ================================================== */
+
+/* 1. PRIMARY LUXURY BUTTON */
+.btn-luxury-primary,
+.btn-primary-luxury {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #5A1E2F 0%, #76334B 50%, #904761 100%);
+  color: #FDF8F4 !important;
+  border: 1.5px solid rgba(212, 180, 131, 0.85) !important;
+  border-radius: 99px 88px 99px 88px / 88px 99px 88px 99px;
+  padding: 0.9rem 1.9rem !important;
+  font-size: 0.825rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase;
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  /* Premium layered depth shadow and inner reflections */
+  box-shadow: 
+    0 5px 16px rgba(118, 51, 75, 0.24), 
+    0 0 10px rgba(212, 180, 131, 0.15),
+    inset 0 1.5px 3px rgba(253, 248, 244, 0.4), 
+    inset 0 -1.5px 2px rgba(0, 0, 0, 0.18);
+  transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.btn-luxury-primary:hover,
+.btn-primary-luxury:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 10px 22px rgba(118, 51, 75, 0.4), 
+    0 0 20px rgba(212, 180, 131, 0.5),
+    inset 0 1.5px 3px rgba(253, 248, 244, 0.5);
+  border-color: rgba(212, 180, 131, 1) !important;
+}
+
+/* Shimmer sweep overlay */
+.btn-luxury-primary::after,
+.btn-primary-luxury::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(253, 248, 244, 0.35), transparent);
+  transform: skewX(-25deg);
+  transition: none;
+}
+
+.btn-luxury-primary:hover::after,
+.btn-primary-luxury:hover::after {
+  left: 180%;
+  transition: left 0.95s ease-in-out;
+}
+
+/* 2. SECONDARY LUXURY BUTTON (Frosted Glass with Edge Glow) */
+.btn-luxury-secondary,
+.btn-secondary-luxury {
+  position: relative;
+  overflow: hidden;
+  background: rgba(253, 248, 244, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #8C4A63 !important;
+  border: 1.5px solid rgba(212, 180, 131, 0.7) !important;
+  border-radius: 99px 88px 99px 88px / 88px 99px 88px 99px;
+  padding: 0.8rem 1.7rem !important;
+  font-size: 0.8rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase;
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 
+    0 5px 12px rgba(140, 74, 99, 0.03),
+    inset 0 1px 1.5px rgba(253, 248, 244, 0.35);
+  transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.btn-luxury-secondary:hover,
+.btn-secondary-luxury:hover {
+  background: linear-gradient(135deg, rgba(235, 207, 211, 0.8) 0%, rgba(253, 248, 244, 0.95) 100%);
+  border-color: rgba(212, 180, 131, 0.9) !important;
+  box-shadow: 
+    0 8px 20px rgba(140, 74, 99, 0.1), 
+    0 0 15px rgba(212, 180, 131, 0.35),
+    inset 0 1px 2px rgba(253, 248, 244, 0.55);
+  transform: translateY(-2px);
+  color: #76334B !important;
+}
+
+.btn-luxury-secondary::after,
+.btn-secondary-luxury::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(212, 180, 131, 0.25), transparent);
+  transform: skewX(-25deg);
+  transition: none;
+}
+
+.btn-luxury-secondary:hover::after,
+.btn-secondary-luxury:hover::after {
+  left: 180%;
+  transition: left 0.95s ease-in-out;
+}
+
+
+/* 3. SPECIAL STANDOUT HERO BUTTON (Ultimate visual flag) */
+.btn-luxury-hero,
+.btn-hero-luxury {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #501927 0%, #76334B 50%, #9C4E69 100%);
+  color: #FDF8F4 !important;
+  border: 2px solid rgba(212, 180, 131, 0.95) !important;
+  border-radius: 99px 88px 99px 88px / 88px 99px 88px 99px;
+  padding: 1.05rem 2.4rem !important;
+  font-size: 0.9rem !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase;
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  /* Heavy ambient gold/burgundy bloom glows */
+  box-shadow: 
+    0 10px 30px rgba(118, 51, 75, 0.3), 
+    0 0 20px rgba(212, 180, 131, 0.35),
+    inset 0 1.5px 3.5px rgba(253, 248, 244, 0.45),
+    inset 0 -1.5px 2px rgba(0, 0, 0, 0.2);
+  transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.btn-luxury-hero:hover,
+.btn-hero-luxury:hover {
+  transform: translateY(-3px);
+  box-shadow: 
+    0 15px 35px rgba(118, 51, 75, 0.4), 
+    0 0 30px rgba(212, 180, 131, 0.65),
+    inset 0 2px 4px rgba(253, 248, 244, 0.55);
+  border-color: rgba(212, 180, 131, 1) !important;
+}
+
+/* Looping shine overlay to immediately catch attention */
+.btn-luxury-hero::before,
+.btn-hero-luxury::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(212, 180, 131, 0.35), transparent);
+  transform: skewX(-25deg);
+  animation: gold-shine-loop 4.5s ease-in-out infinite;
+}
+
+/* Extra active hover shine sweep overlay */
+.btn-luxury-hero::after,
+.btn-hero-luxury::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(253, 248, 244, 0.45), transparent);
+  transform: skewX(-25deg);
+  transition: none;
+}
+
+.btn-luxury-hero:hover::after,
+.btn-hero-luxury:hover::after {
+  left: 180%;
+  transition: left 0.8s ease-in-out;
+}
+
+/* 4. COMPACT NAVBAR CTA MODIFIER */
+.btn-luxury-nav {
+  padding: 0.65rem 1.4rem !important;
+  font-size: 0.725rem !important;
+  font-weight: 800 !important;
+  border-width: 1.5px !important;
+  letter-spacing: 0.12em !important;
+  box-shadow: 
+    0 4px 10px rgba(118, 51, 75, 0.2), 
+    0 0 6px rgba(212, 180, 131, 0.1),
+    inset 0 1px 2px rgba(253, 248, 244, 0.4);
+}
+
+.btn-luxury-nav:hover {
+  transform: translateY(-1.5px) !important;
+  box-shadow: 
+    0 6px 15px rgba(118, 51, 75, 0.3), 
+    0 0 12px rgba(212, 180, 131, 0.35) !important;
+}
+
+/* Floating WhatsApp button premium styles */
+.btn-luxury-float {
+  border-radius: 99px 88px 99px 88px / 88px 99px 88px 99px;
+  background: linear-gradient(135deg, #5A1E2F 0%, #76334B 50%, #904761 100%) !important;
+  border: 1.5px solid rgba(212, 180, 131, 0.85);
+  box-shadow: 
+    0 10px 30px rgba(118, 51, 75, 0.35), 
+    0 0 20px rgba(212, 180, 131, 0.3),
+    inset 0 1.5px 2px rgba(253, 248, 244, 0.4),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.15);
+  transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.btn-luxury-float:hover {
+  transform: scale(1.05) translateY(-2px);
+  box-shadow: 
+    0 12px 36px rgba(118, 51, 75, 0.45), 
+    0 0 25px rgba(212, 180, 131, 0.5),
+    inset 0 1.5px 2px rgba(253, 248, 244, 0.5);
+  border-color: rgba(212, 180, 131, 1);
+}
+
+/* Responsive Scaling for Luxury Buttons on Mobile Screen sizes */
+@media (max-width: 640px) {
+  .btn-luxury-primary,
+  .btn-primary-luxury {
+    padding: 0.75rem 1.5rem !important;
+    font-size: 0.75rem !important;
+  }
+  .btn-luxury-secondary,
+  .btn-secondary-luxury {
+    padding: 0.7rem 1.4rem !important;
+    font-size: 0.75rem !important;
+  }
+  .btn-luxury-hero,
+  .btn-hero-luxury {
+    padding: 0.9rem 1.8rem !important;
+    font-size: 0.8rem !important;
+  }
+}
