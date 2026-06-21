@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   MessageCircle, 
@@ -280,7 +280,7 @@ export default function App() {
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Clock className="w-4 h-4 text-brand-gold shrink-0" />
-                  <span>By Appointment Only (10AM - 8PM)</span>
+                  <span>Easy WhatsApp Booking • Walk-Ins Welcome (10AM - 8PM)</span>
                 </li>
               </ul>
             </div>
@@ -307,7 +307,7 @@ export default function App() {
                 className="w-12 h-12 rounded-full flex items-center justify-center bg-gradient-to-br from-brand-burgundy/90 to-[#5A2538]/95 backdrop-blur-sm border border-brand-gold/45 text-brand-cream shadow-[0_4px_12px_rgba(140,74,99,0.12)] hover:shadow-[0_0_22px_rgba(212,180,131,0.55)] hover:scale-105 hover:-translate-y-0.5 transition-all duration-300 group"
                 aria-label="Call Shalu Herbal"
               >
-                <Phone className="w-4.5 h-4.5 group-hover:rotate-12 transition-transform duration-300" />
+                <Phone className="w-5 h-5 group-hover:rotate-12 transition-transform duration-300" />
               </a>
 
               {/* Instagram Icon Link */}
@@ -316,7 +316,7 @@ export default function App() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-12 h-12 rounded-full flex items-center justify-center bg-gradient-to-br from-brand-burgundy/90 to-[#5A2538]/95 backdrop-blur-sm border border-brand-gold/45 text-brand-cream shadow-[0_4px_12px_rgba(140,74,99,0.12)] hover:shadow-[0_0_22px_rgba(212,180,131,0.55)] hover:scale-105 hover:-translate-y-0.5 transition-all duration-300 group"
-                aria-label="Instagram Profile"
+                aria-label="Follow Shalu Herbal on Instagram"
               >
                 <svg 
                   xmlns="http://www.w3.org/2000/svg" 
@@ -326,7 +326,7 @@ export default function App() {
                   strokeWidth="2" 
                   strokeLinecap="round" 
                   strokeLinejoin="round" 
-                  className="w-4.5 h-4.5 group-hover:scale-110 transition-transform duration-300"
+                  className="w-5 h-5 group-hover:scale-110 transition-transform duration-300"
                 >
                   <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
@@ -340,7 +340,7 @@ export default function App() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-12 h-12 rounded-full flex items-center justify-center bg-gradient-to-br from-brand-burgundy/90 to-[#5A2538]/95 backdrop-blur-sm border border-brand-gold/45 text-brand-cream shadow-[0_4px_12px_rgba(140,74,99,0.12)] hover:shadow-[0_0_22px_rgba(212,180,131,0.55)] hover:scale-105 hover:-translate-y-0.5 transition-all duration-300 group"
-                aria-label="Facebook Page"
+                aria-label="Follow Shalu Herbal on Facebook"
               >
                 <svg 
                   xmlns="http://www.w3.org/2000/svg" 
@@ -350,7 +350,7 @@ export default function App() {
                   strokeWidth="2" 
                   strokeLinecap="round" 
                   strokeLinejoin="round" 
-                  className="w-4.5 h-4.5 group-hover:-rotate-12 transition-transform duration-300"
+                  className="w-5 h-5 group-hover:-rotate-12 transition-transform duration-300"
                 >
                   <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
                 </svg>
@@ -362,9 +362,9 @@ export default function App() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-12 h-12 rounded-full flex items-center justify-center bg-gradient-to-br from-brand-burgundy/90 to-[#5A2538]/95 backdrop-blur-sm border border-brand-gold/45 text-brand-cream shadow-[0_4px_12px_rgba(140,74,99,0.12)] hover:shadow-[0_0_22px_rgba(212,180,131,0.55)] hover:scale-105 hover:-translate-y-0.5 transition-all duration-300 group"
-                aria-label="WhatsApp Chat"
+                aria-label="Chat with Shalu Herbal on WhatsApp"
               >
-                <MessageCircle className="w-4.5 h-4.5 group-hover:scale-110 transition-transform duration-300" />
+                <MessageCircle className="w-5 h-5 group-hover:scale-110 transition-transform duration-300" />
               </a>
             </div>
           </div>

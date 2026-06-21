@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Sparkles, 
@@ -12,15 +12,13 @@ import {
   Leaf,
   Sun,
   Droplet,
-  Compass,
-  Check,
   Award,
   Users,
-  Briefcase,
-  Smile,
   Compass as CompassIcon
 } from 'lucide-react';
 import heroImg from '../assets/herbal_spa_hero.jpg';
+import waxingImg from '../assets/waxing_hero.jpg';
+import threadingImg from '../assets/threading_hero.jpg';
 
 // Custom Count Up Component for Statistics
 const CountUp = ({ end, suffix = "", duration = 1500 }) => {
@@ -156,14 +154,14 @@ export default function Home({ getWhatsAppLink }) {
   return (
     <>
       {/* HERO SECTION WITH LAYERED METALLICS & BACKLIGHT GLOWS */}
-      <section className="relative max-w-7xl mx-auto px-6 pt-10 pb-20 md:py-28 z-10">
+      <section className="relative max-w-7xl mx-auto px-6 pt-10 pb-2 md:pt-16 md:pb-3 z-10">
         {/* Soft atmospheric glows */}
         <div className="absolute top-[10%] right-[5%] w-[450px] h-[450px] rounded-full bg-brand-blush/25 blur-[120px] pointer-events-none z-0" />
         <div className="absolute top-[15%] right-[20%] w-[350px] h-[350px] rounded-full bg-brand-gold/25 blur-[100px] pointer-events-none z-0" />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center relative z-10">
           
-          <div className="lg:col-span-7 flex flex-col items-start text-left">
+          <div className="lg:col-span-6 flex flex-col items-start text-left">
             <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-brand-ivory border border-brand-gold/30 mb-8 animate-pulse-ring">
               <Sparkles className="w-4 h-4 text-brand-gold" />
               <span className="text-xs font-body font-bold uppercase tracking-[0.25em] text-brand-burgundy">
@@ -183,7 +181,7 @@ export default function Home({ getWhatsAppLink }) {
             <div className="flex flex-col sm:flex-row gap-5 w-full sm:w-auto">
               <a 
                 href="#/services"
-                className="px-8 py-4.5 btn-luxury-hero text-sm font-bold tracking-widest uppercase flex items-center justify-center gap-2.5 group relative"
+                className="px-6 py-4.5 btn-luxury-hero text-sm font-bold tracking-widest uppercase flex items-center justify-center gap-2.5 group relative whitespace-nowrap"
               >
                 <Sparkles className="w-4 h-4 text-brand-gold group-hover:rotate-45 group-hover:scale-110 transition-all duration-300" />
                 <span>Explore Services Hub</span>
@@ -193,7 +191,7 @@ export default function Home({ getWhatsAppLink }) {
                 href={getWhatsAppLink("Hi Shalu Herbal, I'm checking your website and would like to inquire about booking a slot.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-8 py-4.5 btn-luxury-secondary text-sm font-bold tracking-widest uppercase flex items-center justify-center gap-2 group"
+                className="px-6 py-4.5 btn-luxury-secondary text-sm font-bold tracking-widest uppercase flex items-center justify-center gap-2 group whitespace-nowrap"
               >
                 <MessageCircle className="w-4 h-4 fill-brand-burgundy text-brand-cream group-hover:scale-110 transition-transform duration-300" />
                 <span>Book via WhatsApp</span>
@@ -201,26 +199,74 @@ export default function Home({ getWhatsAppLink }) {
             </div>
           </div>
           
-          <div className="lg:col-span-5 flex justify-center items-center relative">
+          <div className="lg:col-span-6 flex justify-center items-center relative py-4 sm:py-6">
+            {/* Background botanical leaf decoration */}
             <div className="absolute -top-6 -left-6 z-20 w-16 h-16 text-brand-sage/40 animate-float-1 pointer-events-none">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="0.8">
                 <path d="M12 2C12 2 12 10 3 12C12 14 12 22 12 22C12 22 12 14 21 12C12 10 12 2 12 2Z" />
               </svg>
             </div>
-            
-            <div className="relative w-full max-w-[420px] aspect-square">
-              <div className="absolute inset-1.5 border border-brand-gold/45 organic-shape-1 z-0 rotate-6 transform scale-105" />
-              <div className="absolute inset-4 border border-brand-burgundy/15 organic-shape-2 z-0 -rotate-3 transform scale-102" />
+
+            {/* 3-Image Grid/Flex Composition (No Overlap, Balanced Spa Layout) */}
+            <div className="w-full max-w-[550px] mx-auto lg:ml-6 lg:mr-auto lg:-translate-x-10 flex flex-col gap-6 md:gap-8">
               
-              <div className="w-full h-full organic-shape-1 overflow-hidden border-2 border-brand-gold/60 shadow-lg bg-brand-ivory z-10 relative">
-                <div className="absolute inset-0 bg-gradient-to-t from-brand-burgundy/10 to-transparent z-15 mix-blend-multiply pointer-events-none" />
-                <img 
-                  src={heroImg} 
-                  alt="Bespoke herbal facial treatment at Shalu Herbal" 
-                  className="w-full h-full object-cover object-[62%_35%] transform hover:scale-105 transition-transform duration-700" 
-                  style={{ objectPosition: '62% 35%' }}
-                />
+              {/* Top Row: Threading & Waxing side-by-side */}
+              <div className="flex gap-6 justify-between w-full">
+                
+                {/* 1. Threading Image (Top-Left) */}
+                <div className="w-[42%] aspect-[3/2] z-10 animate-float-1 relative">
+                  {/* Soft glow behind */}
+                  <div className="absolute inset-0 bg-brand-gold/15 rounded-full blur-xl pointer-events-none" />
+                  {/* Decorative border */}
+                  <div className="absolute inset-1.5 border border-brand-gold/45 z-0 rotate-2 transform scale-103 pointer-events-none" style={{ borderRadius: '35% 12% 35% 35% / 35% 12% 35% 35%' }} />
+                  <div className="w-full h-full overflow-hidden border-2 border-brand-gold/50 shadow-[0_12px_24px_rgba(140,74,99,0.05)] bg-brand-ivory z-10 relative" style={{ borderRadius: '35% 12% 35% 35% / 35% 12% 35% 35%' }}>
+                    <img 
+                      src={threadingImg} 
+                      alt="Organic cotton threading" 
+                      className="w-full h-full object-cover object-[right_top] transform hover:scale-105 transition-transform duration-500" 
+                    />
+                  </div>
+                </div>
+
+                {/* 2. Waxing Image (Top-Right) */}
+                <div className="w-[45%] aspect-[3/2] z-10 animate-float-2 relative -translate-x-2 sm:-translate-x-4 md:-translate-x-6 lg:-translate-x-8">
+                  {/* Soft glow behind */}
+                  <div className="absolute inset-0 bg-brand-blush/20 rounded-full blur-xl pointer-events-none" />
+                  {/* Decorative border */}
+                  <div className="absolute inset-1.5 border border-brand-gold/45 organic-shape-3 z-0 -rotate-2 transform scale-103 pointer-events-none" />
+                  <div className="w-full h-full organic-shape-3 overflow-hidden border-2 border-brand-gold/50 shadow-[0_12px_24px_rgba(140,74,99,0.05)] bg-brand-ivory z-10 relative">
+                    <img 
+                      src={waxingImg} 
+                      alt="Hygienic botanical waxing" 
+                      className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500" 
+                    />
+                  </div>
+                </div>
+
               </div>
+
+              {/* Bottom Row: Facial Image centered below */}
+              <div className="flex justify-center w-full">
+                
+                {/* 3. Main Facial Image (Bottom-Center, Dominant Focal Point) */}
+                <div className="w-[54%] aspect-[4/3] z-20 relative mt-[-28px] md:mt-[-36px]">
+                  {/* Decorative background border shapes under main image */}
+                  <div className="absolute inset-1.5 border border-brand-gold/45 organic-shape-1 z-0 rotate-3 transform scale-103 pointer-events-none" />
+                  
+                  {/* The main image itself */}
+                  <div className="w-full h-full organic-shape-1 overflow-hidden border-2 border-brand-gold/60 shadow-[0_15px_30px_rgba(140,74,99,0.08)] bg-brand-ivory z-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-t from-brand-burgundy/10 to-transparent z-15 mix-blend-multiply pointer-events-none" />
+                    <img 
+                      src={heroImg} 
+                      alt="Bespoke herbal facial treatment" 
+                      className="w-full h-full object-cover object-[62%_35%] transform hover:scale-105 transition-transform duration-700" 
+                      style={{ objectPosition: '62% 35%' }}
+                    />
+                  </div>
+                </div>
+
+              </div>
+
             </div>
           </div>
           
@@ -228,7 +274,7 @@ export default function Home({ getWhatsAppLink }) {
       </section>
 
       {/* STATISTICS SECTION WITH RICH BURGUNDY BACKGROUND (INCREASES MAROON PRESENCE) */}
-      <section className="relative py-12 z-10 max-w-7xl mx-auto px-6">
+      <section className="relative pt-8 pb-4 md:pt-14 md:pb-6 z-10 max-w-7xl mx-auto px-6">
         <div className="relative rounded-[36px] overflow-hidden bg-gradient-to-br from-[#73364D] via-brand-burgundy to-[#5A2538] border border-brand-gold/45 shadow-glass max-w-5xl mx-auto py-12 px-8 sm:px-12 text-brand-cream">
           {/* Subtle gold glowing circles in stats panel */}
           <div className="absolute top-0 right-0 w-60 h-60 bg-brand-gold/5 rounded-full blur-2xl pointer-events-none" />

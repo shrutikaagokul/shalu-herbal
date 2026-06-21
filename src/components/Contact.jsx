@@ -3,7 +3,7 @@ import { MapPin, Phone, Shield, Clock, MessageCircle, Map } from 'lucide-react';
 export default function Contact({ getWhatsAppLink }) {
   const hours = [
     { day: "Monday - Sunday", time: "10:00 AM - 8:00 PM" },
-    { day: "Booking Policy", time: "By Appointment Only" }
+    { day: "Booking Policy", time: "Easy WhatsApp Booking • Walk-Ins Welcome" }
   ];
 
   return (
@@ -15,7 +15,7 @@ export default function Contact({ getWhatsAppLink }) {
         <h2 className="text-4xl sm:text-5xl md:text-6xl font-heading text-brand-burgundy mt-3 mb-5 tracking-tight">Connect With Our Studio</h2>
         <div className="w-16 h-[1.5px] bg-brand-gold/60 mx-auto mb-6" />
         <p className="text-base sm:text-lg font-body text-brand-charcoal/80 leading-relaxed">
-          Book your wellness experience or reach out with any treatment questions. We are situated in Choa Chu Kang and run strictly by appointment.
+          Book your wellness experience or reach out with any treatment questions. We are situated in Choa Chu Kang; appointments can be conveniently scheduled via WhatsApp or phone, and walk-ins are always welcome.
         </p>
       </div>
 
@@ -183,7 +183,7 @@ export default function Contact({ getWhatsAppLink }) {
             target="_blank"
             rel="noopener noreferrer"
             className="w-14 h-14 rounded-full flex items-center justify-center bg-gradient-to-br from-brand-burgundy/90 to-[#5A2538]/95 backdrop-blur-sm border border-brand-gold/45 text-brand-cream shadow-[0_4px_12px_rgba(140,74,99,0.12)] hover:shadow-[0_0_22px_rgba(212,180,131,0.55)] hover:scale-105 hover:-translate-y-0.5 transition-all duration-300 group"
-            aria-label="Instagram Profile"
+            aria-label="Follow Shalu Herbal on Instagram"
           >
             <svg 
               xmlns="http://www.w3.org/2000/svg" 
@@ -207,7 +207,7 @@ export default function Contact({ getWhatsAppLink }) {
             target="_blank"
             rel="noopener noreferrer"
             className="w-14 h-14 rounded-full flex items-center justify-center bg-gradient-to-br from-brand-burgundy/90 to-[#5A2538]/95 backdrop-blur-sm border border-brand-gold/45 text-brand-cream shadow-[0_4px_12px_rgba(140,74,99,0.12)] hover:shadow-[0_0_22px_rgba(212,180,131,0.55)] hover:scale-105 hover:-translate-y-0.5 transition-all duration-300 group"
-            aria-label="Facebook Page"
+            aria-label="Follow Shalu Herbal on Facebook"
           >
             <svg 
               xmlns="http://www.w3.org/2000/svg" 
@@ -229,7 +229,7 @@ export default function Contact({ getWhatsAppLink }) {
             target="_blank"
             rel="noopener noreferrer"
             className="w-14 h-14 rounded-full flex items-center justify-center bg-gradient-to-br from-brand-burgundy/90 to-[#5A2538]/95 backdrop-blur-sm border border-brand-gold/45 text-brand-cream shadow-[0_4px_12px_rgba(140,74,99,0.12)] hover:shadow-[0_0_22px_rgba(212,180,131,0.55)] hover:scale-105 hover:-translate-y-0.5 transition-all duration-300 group"
-            aria-label="WhatsApp Chat"
+            aria-label="Chat with Shalu Herbal on WhatsApp"
           >
             <MessageCircle className="w-5 h-5 group-hover:scale-110 transition-transform duration-300" />
           </a>

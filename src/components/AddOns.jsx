@@ -1,4 +1,3 @@
-import React from 'react';
 import { Compass, Flame, Clock, MessageCircle, HelpCircle, Flower2 } from 'lucide-react';
 
 export default function AddOns({ getWhatsAppLink }) {

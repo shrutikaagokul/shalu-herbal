@@ -1,4 +1,3 @@
-import React from 'react';
 import { Camera, Flower2 } from 'lucide-react';
 
 export default function Gallery() {

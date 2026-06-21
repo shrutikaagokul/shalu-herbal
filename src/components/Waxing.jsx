@@ -1,4 +1,3 @@
-import React from 'react';
 import { Droplet, Info, MessageCircle, Sparkles, Smile, Shield, Leaf } from 'lucide-react';
 
 export default function Waxing({ getWhatsAppLink }) {

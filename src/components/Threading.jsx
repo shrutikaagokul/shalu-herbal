@@ -1,4 +1,3 @@
-import React from 'react';
 import { Scissors, Check, MessageCircle, Leaf } from 'lucide-react';
 
 export default function Threading({ getWhatsAppLink }) {

@@ -1,4 +1,3 @@
-import React from 'react';
 import { Flower2, Check, MessageCircle, Star, Clock, Sparkles } from 'lucide-react';
 
 export default function Facials({ getWhatsAppLink }) {
@@ -129,7 +128,7 @@ export default function Facials({ getWhatsAppLink }) {
 
                   <div className="mt-6 pt-5 border-t border-brand-gold/10 flex items-center justify-between">
                     <span className="text-xs font-body tracking-wider text-brand-charcoal/60 uppercase">
-                      By Appointment Only
+                      Easy WhatsApp Booking • Walk-Ins Welcome
                     </span>
                     <a 
                       href={getWhatsAppLink(`Hi Shalu Herbal, I would like to book a Facial session: ${item.name} (${item.price}).`)}
