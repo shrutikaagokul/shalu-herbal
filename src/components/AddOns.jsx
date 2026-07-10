@@ -1,4 +1,5 @@
 import { Compass, Flame, Clock, MessageCircle, HelpCircle, Flower2 } from 'lucide-react';
+import { trackWhatsAppClick } from '../utils/ads.js';
 
 export default function AddOns({ getWhatsAppLink }) {
   const addOns = [
@@ -13,7 +14,7 @@ export default function AddOns({ getWhatsAppLink }) {
     {
       name: "Hot Oil Treatment",
       price: "$35",
-      duration: "45 Mins",
+      duration: "30 Mins",
       icon: <Flame className="w-6 h-6 text-brand-burgundy" />,
       description: "Ayurvedic massage using warm, herb-infused coconut oil massaged directly into hair roots to soothe stress and nourish scalp cells.",
       message: "Hi Shalu Herbal, I would like to book a Hot Oil Treatment ($35)."
@@ -60,15 +61,15 @@ export default function AddOns({ getWhatsAppLink }) {
 
   return (
     <div className="max-w-7xl mx-auto px-6 py-12 md:py-20 z-10 relative">
-      
+
       {/* HERO BANNER */}
       <div className="relative rounded-[32px] overflow-hidden bg-brand-ivory border border-brand-gold/35 p-10 md:p-16 mb-20 text-center max-w-4xl mx-auto">
         <div className="absolute top-[-30%] left-[-10%] w-60 h-60 bg-brand-blush/35 rounded-full blur-3xl pointer-events-none" />
-        
+
         <div className="w-14 h-14 rounded-full bg-brand-cream border border-brand-gold/30 flex items-center justify-center text-brand-burgundy mx-auto mb-5 shadow-sm">
           <Compass className="w-6 h-6" />
         </div>
-        
+
         <span className="text-xs sm:text-sm font-body font-bold uppercase tracking-[0.2em] text-brand-burgundy font-black">
           Holistic Spa Enhancements
         </span>
@@ -86,11 +87,11 @@ export default function AddOns({ getWhatsAppLink }) {
         <h3 className="font-heading text-2xl sm:text-3xl text-brand-charcoal mb-10 text-center md:text-left">
           Add-On Treatment Menu
         </h3>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {addOns.map((service, idx) => (
-            <div 
-              key={idx} 
+            <div
+              key={idx}
               className="glass-card p-8 rounded-3xl flex flex-col justify-between bg-brand-cream/35 border border-brand-gold/15 h-full text-left"
             >
               <div>
@@ -102,7 +103,7 @@ export default function AddOns({ getWhatsAppLink }) {
                     {service.name}
                   </h4>
                 </div>
-                
+
                 <div className="flex items-center gap-1.5 text-xs font-semibold text-brand-charcoal/60 mb-4">
                   <Clock className="w-4 h-4 text-brand-gold" />
                   <span>{service.duration}</span>
@@ -117,10 +118,11 @@ export default function AddOns({ getWhatsAppLink }) {
                 <span className="text-xl sm:text-2xl font-heading font-black text-brand-burgundy">
                   {service.price}
                 </span>
-                <a 
+                <a
                   href={getWhatsAppLink(service.message)}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={trackWhatsAppClick}
                   className="px-4 py-2.5 btn-luxury-secondary text-[10px] font-body font-bold uppercase tracking-widest flex items-center justify-center gap-1 group"
                 >
                   <span>Book</span>
@@ -137,11 +139,11 @@ export default function AddOns({ getWhatsAppLink }) {
         <h3 className="font-heading text-2xl sm:text-3xl text-brand-charcoal mb-10 text-center md:text-left">
           Herbal Treatment Storytelling
         </h3>
-        
+
         <div className="space-y-10">
           {stories.map((story, idx) => (
-            <div 
-              key={idx} 
+            <div
+              key={idx}
               className="bg-brand-ivory/60 border border-brand-gold/15 rounded-[28px] p-8 md:p-10 flex flex-col md:flex-row gap-6 md:gap-8 items-start"
             >
               <div className="w-12 h-12 rounded-full bg-brand-cream flex items-center justify-center border border-brand-gold/20 shrink-0 text-brand-burgundy shadow-sm">
@@ -166,7 +168,7 @@ export default function AddOns({ getWhatsAppLink }) {
           Wellness Add-Ons FAQ
         </h3>
         <div className="w-16 h-[1.5px] bg-brand-gold/60 mx-auto mb-10" />
-        
+
         <div className="space-y-8">
           {faqs.map((faq, idx) => (
             <div key={idx} className="pb-8 border-b border-brand-gold/10 last:border-b-0 last:pb-0 last:mb-0">
@@ -194,10 +196,11 @@ export default function AddOns({ getWhatsAppLink }) {
           <p className="text-sm sm:text-base font-body text-brand-charcoal/80 max-w-lg mx-auto leading-relaxed mb-8">
             Ready to enhance your session? Click below to secure your add-on booking slot via WhatsApp.
           </p>
-          <a 
+          <a
             href={getWhatsAppLink("Hi Shalu Herbal, I would like to book a Wellness Add-On service.")}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={trackWhatsAppClick}
             className="inline-flex items-center gap-2 px-8 py-4.5 btn-luxury-primary text-xs font-bold tracking-widest uppercase group"
           >
             <MessageCircle className="w-4 h-4 fill-brand-cream text-brand-burgundy group-hover:scale-110 transition-transform duration-300" />

@@ -1,4 +1,5 @@
 import { Scissors, Check, MessageCircle, Leaf } from 'lucide-react';
+import { trackWhatsAppClick } from '../utils/ads.js';
 
 export default function Threading({ getWhatsAppLink }) {
   const threadingServices = [
@@ -67,6 +68,7 @@ export default function Threading({ getWhatsAppLink }) {
                   href={getWhatsAppLink(`Hi Shalu Herbal, I would like to book a Threading session: ${service.name} (${service.price}).`)}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={trackWhatsAppClick}
                   className="px-5 py-2.5 btn-luxury-secondary text-[10px] font-body font-bold uppercase tracking-widest flex items-center justify-center gap-1.5 group"
                 >
                   <span>Book</span>
@@ -113,6 +115,7 @@ export default function Threading({ getWhatsAppLink }) {
             href={getWhatsAppLink("Hi Shalu Herbal, I would like to book a Threading session.")}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={trackWhatsAppClick}
             className="inline-flex items-center gap-2 px-8 py-4.5 btn-luxury-primary text-xs font-bold tracking-widest uppercase group"
           >
             <MessageCircle className="w-4 h-4 fill-brand-cream text-brand-burgundy group-hover:scale-110 transition-transform duration-300" />

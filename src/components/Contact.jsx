@@ -1,4 +1,5 @@
 import { MapPin, Phone, Shield, Clock, MessageCircle, Map } from 'lucide-react';
+import { trackWhatsAppClick } from '../utils/ads.js';
 
 export default function Contact({ getWhatsAppLink }) {
   const hours = [
@@ -146,6 +147,7 @@ export default function Contact({ getWhatsAppLink }) {
             href={getWhatsAppLink("Hi Shalu Herbal, I would like to book a salon appointment.")}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={trackWhatsAppClick}
             className="inline-flex items-center gap-2 px-8 py-4.5 btn-luxury-primary text-xs font-bold tracking-widest uppercase group"
           >
             <MessageCircle className="w-4 h-4 fill-brand-cream text-brand-burgundy group-hover:scale-110 transition-transform duration-300" />
@@ -228,6 +230,7 @@ export default function Contact({ getWhatsAppLink }) {
             href="https://wa.me/6597505371"
             target="_blank"
             rel="noopener noreferrer"
+            onClick={trackWhatsAppClick}
             className="w-14 h-14 rounded-full flex items-center justify-center bg-gradient-to-br from-brand-burgundy/90 to-[#5A2538]/95 backdrop-blur-sm border border-brand-gold/45 text-brand-cream shadow-[0_4px_12px_rgba(140,74,99,0.12)] hover:shadow-[0_0_22px_rgba(212,180,131,0.55)] hover:scale-105 hover:-translate-y-0.5 transition-all duration-300 group"
             aria-label="Chat with Shalu Herbal on WhatsApp"
           >

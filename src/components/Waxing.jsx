@@ -1,4 +1,5 @@
 import { Droplet, Info, MessageCircle, Sparkles, Smile, Shield, Leaf } from 'lucide-react';
+import { trackWhatsAppClick } from '../utils/ads.js';
 
 export default function Waxing({ getWhatsAppLink }) {
   // Waxing services grouped by categories exactly
@@ -106,6 +107,7 @@ export default function Waxing({ getWhatsAppLink }) {
                         href={getWhatsAppLink(`Hi Shalu Herbal, I would like to book a Waxing session: ${item.name} (${item.price}).`)}
                         target="_blank"
                         rel="noopener noreferrer"
+                        onClick={trackWhatsAppClick}
                         className="px-3.5 py-1.5 btn-luxury-secondary text-[9px] font-body font-bold uppercase tracking-widest flex items-center justify-center gap-1 group"
                       >
                         <span>Book</span>
@@ -169,6 +171,7 @@ export default function Waxing({ getWhatsAppLink }) {
             href={getWhatsAppLink("Hi Shalu Herbal, I would like to book a Waxing session.")}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={trackWhatsAppClick}
             className="inline-flex items-center gap-2 px-8 py-4.5 btn-luxury-primary text-xs font-bold tracking-widest uppercase group"
           >
             <MessageCircle className="w-4 h-4 fill-brand-cream text-brand-burgundy group-hover:scale-110 transition-transform duration-300" />

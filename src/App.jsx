@@ -20,6 +20,7 @@ import Facials from './components/Facials.jsx';
 import AddOns from './components/AddOns.jsx';
 import Gallery from './components/Gallery.jsx';
 import Contact from './components/Contact.jsx';
+import { trackWhatsAppClick } from './utils/ads.js';
 
 // Logo and layout assets
 import logoImg from './assets/logo.png';
@@ -124,14 +125,14 @@ export default function App() {
 
       {/* HEADER WITH PROMINENT LOGO BANNER */}
       <header className="sticky top-0 w-full z-50 glass-header">
-        <div className="max-w-7xl mx-auto px-6 py-5 sm:py-6 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-6 py-3.5 sm:py-4 flex items-center justify-between">
           
           {/* Logo link using scaled-up original horizontal logo.png image */}
           <a href="#/" className="flex items-center shrink-0 filter drop-shadow-[0_0_12px_rgba(212,180,131,0.38)] hover:scale-[1.02] transition-all duration-300">
             <img 
               src={logoImg} 
               alt="Shalu Herbal Beauty Services logo banner" 
-              className="h-[52px] sm:h-[58px] md:h-[68px] lg:h-[78px] w-auto object-contain transition-all duration-300" 
+              className="h-[62px] sm:h-[68px] md:h-[78px] lg:h-[88px] w-auto rounded-[8px] object-contain transition-all duration-300" 
             />
           </a>
           
@@ -159,6 +160,7 @@ export default function App() {
               href={getWhatsAppLink("Hi Shalu Herbal, I would like to book a beauty spa session.")}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={trackWhatsAppClick}
               className="hidden sm:inline-flex items-center gap-1.5 btn-luxury-primary btn-luxury-nav group"
             >
               <span>Book Now</span>
@@ -202,6 +204,7 @@ export default function App() {
                   href={getWhatsAppLink("Hi Shalu Herbal, I would like to book an appointment.")}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={trackWhatsAppClick}
                   className="mt-2 py-3.5 btn-luxury-primary text-center text-xs font-bold tracking-widest uppercase flex items-center justify-center gap-2 group"
                 >
                   <MessageCircle className="w-4 h-4 fill-brand-cream text-brand-burgundy group-hover:scale-110 transition-transform duration-300" />
@@ -239,11 +242,11 @@ export default function App() {
             {/* Branding Column */}
             <div className="lg:col-span-5 flex flex-col items-start">
               {/* Display logo inside a frosted glass display case with a soft gold border and champagne shadow glow */}
-              <div className="flex items-center gap-3 mb-8 bg-brand-cream/95 px-8 py-5 rounded-[24px] border-2 border-brand-gold/45 shadow-[0_12px_36px_rgba(212,180,131,0.22)]">
+              <div className="flex items-center justify-center mb-8 bg-brand-cream/95 p-1.5 sm:p-2 rounded-[24px] border-2 border-brand-gold/45 shadow-[0_12px_36px_rgba(212,180,131,0.22)] w-full max-w-[260px] sm:max-w-[300px]">
                 <img 
                   src={logoImg} 
                   alt="Shalu Herbal Beauty Services logo banner in footer" 
-                  className="h-16 sm:h-20 w-auto object-contain filter drop-shadow-[0_0_8px_rgba(212,180,131,0.25)]" 
+                  className="w-[92%] h-auto rounded-[18px] object-contain filter drop-shadow-[0_0_8px_rgba(212,180,131,0.25)]" 
                 />
               </div>
               <p className="text-sm font-body text-brand-cream/80 leading-relaxed max-w-sm text-left">
@@ -361,6 +364,7 @@ export default function App() {
                 href="https://wa.me/6597505371"
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={trackWhatsAppClick}
                 className="w-12 h-12 rounded-full flex items-center justify-center bg-gradient-to-br from-brand-burgundy/90 to-[#5A2538]/95 backdrop-blur-sm border border-brand-gold/45 text-brand-cream shadow-[0_4px_12px_rgba(140,74,99,0.12)] hover:shadow-[0_0_22px_rgba(212,180,131,0.55)] hover:scale-105 hover:-translate-y-0.5 transition-all duration-300 group"
                 aria-label="Chat with Shalu Herbal on WhatsApp"
               >
@@ -383,6 +387,7 @@ export default function App() {
           href={getWhatsAppLink("Hello Shalu Herbal, I would like to book a beauty treatment session.")}
           target="_blank" 
           rel="noopener noreferrer"
+          onClick={trackWhatsAppClick}
           className="flex items-center gap-2 text-brand-cream p-3.5 btn-luxury-float group animate-pulse-ring"
         >
           <MessageCircle className="w-6 h-6 fill-brand-cream text-[#76334B] group-hover:scale-110 transition-transform duration-300" />

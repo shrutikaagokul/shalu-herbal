@@ -19,6 +19,7 @@ import {
 import heroImg from '../assets/herbal_spa_hero.jpg';
 import waxingImg from '../assets/waxing_hero.jpg';
 import threadingImg from '../assets/threading_hero.jpg';
+import { trackWhatsAppClick } from '../utils/ads.js';
 
 // Custom Count Up Component for Statistics
 const CountUp = ({ end, suffix = "", duration = 1500 }) => {
@@ -191,6 +192,7 @@ export default function Home({ getWhatsAppLink }) {
                 href={getWhatsAppLink("Hi Shalu Herbal, I'm checking your website and would like to inquire about booking a slot.")}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={trackWhatsAppClick}
                 className="px-6 py-4.5 btn-luxury-secondary text-sm font-bold tracking-widest uppercase flex items-center justify-center gap-2 group whitespace-nowrap"
               >
                 <MessageCircle className="w-4 h-4 fill-brand-burgundy text-brand-cream group-hover:scale-110 transition-transform duration-300" />
@@ -549,6 +551,7 @@ export default function Home({ getWhatsAppLink }) {
                       href={getWhatsAppLink(experiences.find(e => e.id === finderConcern).message)}
                       target="_blank"
                       rel="noopener noreferrer"
+                      onClick={trackWhatsAppClick}
                       className="px-6 py-4 btn-luxury-primary text-xs font-bold tracking-widest uppercase flex items-center justify-center gap-2 group"
                     >
                       <MessageCircle className="w-4 h-4 fill-brand-cream text-brand-burgundy group-hover:scale-110 transition-transform duration-300" />
@@ -605,6 +608,7 @@ export default function Home({ getWhatsAppLink }) {
                   href={getWhatsAppLink("Hi Shalu Herbal, I would like to book your Golden Glow Facial ($95).")}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={trackWhatsAppClick}
                   className="w-full max-w-[230px] mx-auto btn-luxury-secondary text-xs font-bold tracking-widest uppercase flex items-center justify-center gap-2 group"
                 >
                   <span>Book on WhatsApp</span>
@@ -636,6 +640,7 @@ export default function Home({ getWhatsAppLink }) {
                   href={getWhatsAppLink("Hi Shalu Herbal, I would like to book your Eyebrows / Upper Lip threading treatment ($10).")}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={trackWhatsAppClick}
                   className="w-full max-w-[230px] mx-auto btn-luxury-secondary text-xs font-bold tracking-widest uppercase flex items-center justify-center gap-2 group"
                 >
                   <span>Book on WhatsApp</span>
@@ -667,6 +672,7 @@ export default function Home({ getWhatsAppLink }) {
                   href={getWhatsAppLink("Hi Shalu Herbal, I would like to book your Hot Oil Treatment ($35).")}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={trackWhatsAppClick}
                   className="w-full max-w-[230px] mx-auto btn-luxury-secondary text-xs font-bold tracking-widest uppercase flex items-center justify-center gap-2 group"
                 >
                   <span>Book on WhatsApp</span>
@@ -705,6 +711,7 @@ export default function Home({ getWhatsAppLink }) {
               href={getWhatsAppLink("Hello Shalu Herbal, I would like to book an appointment.")}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={trackWhatsAppClick}
               className="inline-flex items-center gap-2 px-8 py-4.5 btn-luxury-primary text-xs font-bold tracking-widest uppercase group"
             >
               <MessageCircle className="w-4 h-4 fill-brand-cream text-brand-burgundy group-hover:scale-110 transition-transform duration-300" />

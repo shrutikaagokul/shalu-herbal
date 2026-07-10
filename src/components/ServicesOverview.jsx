@@ -1,10 +1,10 @@
-import { 
-  Scissors, 
-  Droplet, 
-  Flower2, 
-  Flame, 
-  Compass, 
-  ChevronRight 
+import {
+  Scissors,
+  Droplet,
+  Flower2,
+  Flame,
+  Compass,
+  ChevronRight
 } from 'lucide-react';
 
 export default function ServicesOverview() {
@@ -68,8 +68,8 @@ export default function ServicesOverview() {
       {/* Grid of categories */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {categories.map((cat, idx) => (
-          <div 
-            key={idx} 
+          <div
+            key={idx}
             className="glass-card p-8 rounded-[28px] flex flex-col justify-between h-full bg-brand-cream/40 border border-brand-gold/20"
           >
             <div>
@@ -86,14 +86,14 @@ export default function ServicesOverview() {
                   </h3>
                 </div>
               </div>
-              
+
               <p className="text-sm sm:text-base font-body text-brand-charcoal/85 leading-relaxed mb-6 text-left">
                 {cat.description}
               </p>
             </div>
 
             <div className="pt-4 border-t border-brand-gold/10 text-left">
-              <a 
+              <a
                 href={cat.link}
                 className="px-5 py-2.5 btn-luxury-secondary text-xs font-body font-bold uppercase tracking-widest inline-flex items-center gap-1 group"
               >
